@@ -8,7 +8,7 @@ HomeVerse is a responsive and visually appealing e-commerce platform where users
 
 ## 🌐 Live Demo
 
-🚀 **Coming Soon** (Vercel Deployment)
+🚀 https://homeverse-ten.vercel.app/
 
 ---
 
